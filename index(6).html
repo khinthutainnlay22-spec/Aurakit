@@ -1,0 +1,1397 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>
+   Aurakit - Visual Stylist
+  </title>
+<link href="style(5).css" rel="stylesheet"/>
+<!-- Icons -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet"/>
+</head>
+<body>
+<!-- ================= SIDEBAR ================= -->
+<aside class="sidebar">
+<div class="brand">
+<div class="brand-icon">
+     A
+    </div>
+<div>
+<h2>
+      Aurakit
+     </h2>
+<span>
+      Visual Stylist
+     </span>
+</div>
+</div>
+<nav class="navigation">
+<a class="nav-item active" data-page="home" href="#">
+<i class="fa-solid fa-house">
+</i>
+<span>
+      Home
+     </span>
+</a>
+<a class="nav-item" data-page="profile" href="#">
+<i class="fa-solid fa-user">
+</i>
+<span>
+      Style Profile
+     </span>
+</a>
+<a class="nav-item" data-page="recommendations" href="#">
+<i class="fa-solid fa-wand-magic-sparkles">
+</i>
+<span>
+      Recommendations
+     </span>
+</a>
+<a class="nav-item" data-page="ai-stylist" href="#">
+<i class="fa-solid fa-robot"></i>
+<span>AI Stylist</span>
+</a>
+<a class="nav-item" data-page="palette" href="#">
+<i class="fa-solid fa-palette">
+</i>
+<span>
+      Color Palette
+     </span>
+</a>
+<a class="nav-item" data-page="favorites" href="#">
+<i class="fa-solid fa-heart">
+</i>
+<span>
+      Favorites
+     </span>
+</a>
+<a class="nav-item" data-page="looks" href="#">
+<i class="fa-solid fa-shirt">
+</i>
+<span>
+      My Looks
+     </span>
+
+<a class="nav-item" data-page="history" href="#">
+<i class="fa-solid fa-clock-rotate-left">
+</i>
+<span>
+      History
+     </span>
+</a>
+<a class="nav-item" data-page="settings" href="#">
+<i class="fa-solid fa-gear">
+</i>
+<span>
+      Settings
+     </span>
+</a>
+</nav>
+<!-- Premium Card -->
+<div class="premium-card">
+<h3>
+     Unlock Premium ✨
+    </h3>
+<p>
+     More looks, AI stylist chat
+                &amp; exclusive features.
+    </p>
+<button>
+     Upgrade Now
+    </button>
+</div>
+</aside>
+<!-- ================= MAIN ================= -->
+<main class="main-content">
+<!-- TOP BAR -->
+<header class="topbar">
+<div>
+<p class="welcome-small">
+      Your Personal AI Stylist
+     </p>
+<h1>
+      Let's find your best style ✨
+     </h1>
+</div>
+<div class="profile-button">
+<div class="profile-avatar">
+      K
+     </div>
+<div>
+<strong>
+       My Profile
+      </strong>
+<small>
+       Style Explorer
+      </small>
+</div>
+<i class="fa-solid fa-chevron-down">
+</i>
+</div>
+</header>
+<!-- ================= PROGRESS ================= -->
+<section class="progress-section">
+<div class="progress-info">
+<span>
+      Step
+      <strong id="currentStep">
+       1
+      </strong>
+      of 5
+     </span>
+<span>
+<strong id="progressPercent">
+       20%
+      </strong>
+</span>
+</div>
+<div class="progress-track">
+<div class="progress-fill" id="progressBar">
+</div>
+</div>
+</section>
+<!-- ================= STYLE FORM ================= -->
+<section class="stylist-card">
+<div class="card-header">
+<div>
+<span class="section-label">
+       STYLE PROFILE
+      </span>
+<h2>
+       Tell us about yourself
+      </h2>
+<p>
+       We'll use your information to
+                        create a personalized style.
+      </p>
+</div>
+<div class="sparkle">
+      ✨
+     </div>
+</div>
+<!-- INPUT GRID -->
+<div class="input-grid">
+<!-- FACE SHAPE -->
+<div class="input-box">
+<div class="input-icon">
+<i class="fa-regular fa-face-smile">
+</i>
+</div>
+<div class="input-content">
+<label>
+        Face Shape
+       </label>
+<select id="faceShape">
+<option value="Oval">
+         Oval
+        </option>
+<option value="Round">
+         Round
+        </option>
+<option value="Square">
+         Square
+        </option>
+<option value="Heart">
+         Heart
+        </option>
+<option value="Diamond">
+         Diamond
+        </option>
+<option value="Rectangle">
+         Rectangle
+        </option>
+</select>
+</div>
+</div>
+<!-- SKIN TONE -->
+<div class="input-box">
+<div class="input-icon">
+<i class="fa-solid fa-droplet">
+</i>
+</div>
+<div class="input-content">
+<label>
+        Skin Tone
+       </label>
+<select id="skinTone">
+<option value="Fair">
+         Fair
+        </option>
+<option value="Medium">
+         Medium
+        </option>
+<option value="Tan">
+         Tan
+        </option>
+<option value="Brown">
+         Brown
+        </option>
+<option value="Deep/Dark">
+         Deep / Dark
+        </option>
+</select>
+</div>
+</div>
+<!-- BODY SHAPE -->
+<div class="input-box">
+<div class="input-icon">
+<i class="fa-solid fa-person">
+</i>
+</div>
+<div class="input-content">
+<label>
+        Body Shape
+       </label>
+<select id="bodyShape">
+<option value="Slim">
+         Slim
+        </option>
+<option value="Fit">
+         Fit
+        </option>
+<option value="Chubby">
+         Chubby
+        </option>
+<option value="Curvy">
+         Curvy
+        </option>
+</select>
+</div>
+</div>
+<!-- HEIGHT -->
+<div class="input-box">
+<div class="input-icon">
+<i class="fa-solid fa-ruler-vertical">
+</i>
+</div>
+<div class="input-content">
+<label>
+        Height
+       </label>
+<select id="heightRange">
+<option value="&lt;158 cm">
+         Under 158 cm
+        </option>
+<option value="155–168 cm">
+         155 – 168 cm
+        </option>
+<option value="160–168 cm">
+         160 – 168 cm
+        </option>
+<option value="~173 cm">
+         Around 173 cm
+        </option>
+</select>
+</div>
+</div>
+<!-- OCCASION -->
+<div class="input-box full-width">
+<div class="input-icon">
+<i class="fa-regular fa-calendar">
+</i>
+</div>
+<div class="input-content">
+<label>
+        Where are you going?
+       </label>
+<select id="occasion">
+<option value="University">
+         🎓 University
+        </option>
+<option value="Cafe">
+         ☕ Cafe
+        </option>
+<option value="Date">
+         💕 Date
+        </option>
+<option value="Work">
+         💼 Work
+        </option>
+<option value="Party">
+         🎉 Party
+        </option>
+<option value="Wedding">
+         💍 Wedding
+        </option>
+<option value="Photoshoot">
+         📸 Photoshoot
+        </option>
+</select>
+</div>
+</div>
+</div>
+<!-- BUTTON -->
+<div class="form-footer">
+<p>
+      ✨ Your information stays private
+     </p>
+<button class="primary-button" id="generateBtn">
+      Generate My Style
+      <i class="fa-solid fa-arrow-right">
+</i>
+</button>
+</div>
+</section>
+<!-- ================= RESULT ================= -->
+<section class="result-preview hidden" id="resultPreview">
+<!-- RESULT HEADER -->
+<div class="result-header">
+<div>
+<span class="section-label">
+       YOUR PERSONAL STYLE REPORT
+      </span>
+<h2>
+       Your Recommended Look ✨
+      </h2>
+<p class="result-subtitle">
+       A look created specifically for you.
+      </p>
+</div>
+<button class="save-button" id="saveLookBtn">
+<i class="fa-regular fa-heart">
+</i>
+      Save Look
+     </button>
+</div>
+<!-- =====================================================
+     FAVORITES
+     ===================================================== -->
+<!-- =====================================================
+     MY LOOKS
+     ===================================================== -->
+<!-- =====================================================
+     HISTORY
+     ===================================================== -->
+<!-- ================= MATCH SCORE ================= -->
+<div class="match-card">
+<div class="score-circle" id="scoreCircle">
+<strong id="matchScore">
+       92%
+      </strong>
+<span>
+       Match
+      </span>
+</div>
+<div class="score-text">
+<span class="mini-label">
+       STYLE COMPATIBILITY
+      </span>
+<h3 id="matchMessage">
+       Amazing Match! ✨
+      </h3>
+<p>
+       Your features, colors and occasion
+                work beautifully together.
+      </p>
+</div>
+</div>
+<!-- ================= INDIVIDUAL SCORES ================= -->
+<div class="score-breakdown">
+<div class="mini-score">
+<div class="mini-score-top">
+<span>
+        Face Shape
+       </span>
+<strong id="faceScore">
+        95%
+       </strong>
+</div>
+<div class="mini-track">
+<div class="mini-fill" id="faceScoreBar">
+</div>
+</div>
+</div>
+<div class="mini-score">
+<div class="mini-score-top">
+<span>
+        Skin Tone
+       </span>
+<strong id="skinScore">
+        91%
+       </strong>
+</div>
+<div class="mini-track">
+<div class="mini-fill" id="skinScoreBar">
+</div>
+</div>
+</div>
+<div class="mini-score">
+<div class="mini-score-top">
+<span>
+        Body Shape
+       </span>
+<strong id="bodyScore">
+        94%
+       </strong>
+</div>
+<div class="mini-track">
+<div class="mini-fill" id="bodyScoreBar">
+</div>
+</div>
+</div>
+<div class="mini-score">
+<div class="mini-score-top">
+<span>
+        Occasion
+       </span>
+<strong id="occasionScore">
+        96%
+       </strong>
+</div>
+<div class="mini-track">
+<div class="mini-fill" id="occasionScoreBar">
+</div>
+</div>
+</div>
+</div>
+<!-- ================= STYLE PERSONALITY ================= -->
+<div class="personality-card">
+<div class="personality-icon">
+      ✨
+     </div>
+<div>
+<span class="mini-label">
+       YOUR STYLE PERSONALITY
+      </span>
+<h3 id="stylePersonality">
+       Soft Elegant
+      </h3>
+<p id="personalityDescription">
+       A balanced style that combines
+                feminine details with effortless elegance.
+      </p>
+</div>
+</div>
+<!-- ================= COMPLETE LOOK ================= -->
+<div class="subsection-header">
+<div>
+<span class="section-label">
+       COMPLETE LOOK
+      </span>
+<h3>
+       Everything that works for you
+      </h3>
+</div>
+</div>
+<div class="look-grid">
+<!-- GLASSES -->
+<div class="look-item">
+<div class="look-image-wrapper">
+<img alt="Recommended Glasses" id="glassesImage" src="glasses.jpg"/>
+<span class="match-badge">
+        Best Match
+       </span>
+</div>
+<span>
+       Glasses
+      </span>
+<strong id="recommendedGlasses">
+       Cat-eye
+      </strong>
+</div>
+<!-- HAIR -->
+<div class="look-item">
+<div class="look-image-wrapper">
+<img alt="Recommended Hair" id="hairImage" src="hair.jpg"/>
+<span class="match-badge">
+        Best Match
+       </span>
+</div>
+<span>
+       Hair
+      </span>
+<strong id="recommendedHair">
+       Curtain Bangs
+      </strong>
+</div>
+<!-- MAKEUP -->
+<div class="look-item">
+<div class="look-image-wrapper">
+<img alt="Recommended Makeup" id="makeupImage" src="makeup.jpg"/>
+<span class="match-badge">
+        Best Match
+       </span>
+</div>
+<span>
+       Makeup
+      </span>
+<strong id="recommendedMakeup">
+       Soft Pink Korean
+      </strong>
+</div>
+<!-- OUTFIT -->
+<div class="look-item">
+<div class="look-image-wrapper">
+<img alt="Recommended Outfit" id="outfitImage" src="Y2k2.jpg"/>
+<span class="match-badge">
+        Best Match
+       </span>
+</div>
+<span>
+       Outfit
+      </span>
+<strong id="recommendedOutfit">
+       Romantic Style
+      </strong>
+</div>
+</div>
+<!-- =====================================================
+     PART 9 — ITEM DETAIL MODAL
+     ===================================================== -->
+
+<!-- ================= COLOR PALETTE ================= -->
+<div class="palette-section">
+<div class="subsection-header">
+<div>
+<span class="section-label">
+        PERSONAL COLOR PALETTE
+       </span>
+<h3>
+        Colors that complement you 🎨
+       </h3>
+<p>
+        Suggested colors based on your selected
+                    skin tone and overall style.
+       </p>
+</div>
+</div>
+<div class="color-palette" id="colorPalette">
+<!-- JS WILL INSERT COLORS HERE -->
+</div>
+</div>
+<!-- =====================================================
+     AI STYLIST CHAT
+     ===================================================== -->
+
+<!-- =====================================================
+     PART 10 — LOOK BUILDER
+     ===================================================== -->
+
+<!-- ================= WHY THIS LOOK ================= -->
+<div class="why-card">
+<div class="why-icon">
+      🧠
+     </div>
+<div>
+<span class="mini-label">
+       STYLE INSIGHT
+      </span>
+<h3>
+       Why this look suits you
+      </h3>
+<p id="recommendationReason">
+       Your selected features work well
+                with this combination.
+      </p>
+</div>
+</div>
+<!-- ================= ACTIONS ================= -->
+<div class="result-actions">
+<button class="secondary-button" id="editLookBtn">
+<i class="fa-solid fa-pen">
+</i>
+      Edit My Profile
+     </button>
+<button class="primary-button" id="newLookBtn">
+      Create Another Look
+      <i class="fa-solid fa-wand-magic-sparkles">
+</i>
+</button>
+</div>
+</section><div class="style-modal-overlay hidden" id="styleModalOverlay">
+<div class="style-modal">
+<!-- CLOSE -->
+<button class="modal-close" id="modalCloseBtn">
+<i class="fa-solid fa-xmark"></i>
+</button>
+<!-- IMAGE -->
+<div class="modal-image-wrapper">
+<img alt="Style Item" id="modalImage" src="Y2k2.jpg"/>
+<span class="modal-category" id="modalCategory">
+                Outfit
+            </span>
+</div>
+<!-- CONTENT -->
+<div class="modal-content">
+<span class="section-label">
+                STYLE DETAILS
+            </span>
+<h2 id="modalTitle">
+                Romantic Style
+            </h2>
+<p class="modal-description" id="modalDescription">
+                A soft and feminine style with
+                elegant details.
+            </p>
+<!-- TAGS -->
+<div class="modal-tags" id="modalTags">
+</div>
+<!-- DETAILS -->
+<div class="modal-detail-grid">
+<div class="modal-detail">
+<span>
+                        Best For
+                    </span>
+<strong id="modalBestFor">
+                        Date
+                    </strong>
+</div>
+<div class="modal-detail">
+<span>
+                        Match
+                    </span>
+<strong id="modalMatch">
+                        94%
+                    </strong>
+</div>
+<div class="modal-detail">
+<span>
+                        Style Vibe
+                    </span>
+<strong id="modalVibe">
+                        Feminine
+                    </strong>
+</div>
+<div class="modal-detail">
+<span>
+                        Color
+                    </span>
+<strong id="modalColor">
+                        Rose
+                    </strong>
+</div>
+</div>
+<!-- TIP -->
+<div class="modal-tip">
+<div class="modal-tip-icon">
+                    💡
+                </div>
+<div>
+<span class="mini-label">
+                        STYLING TIP
+                    </span>
+<p id="modalTip">
+                        Keep the rest of the look simple
+                        so this item remains the focus.
+                    </p>
+</div>
+</div>
+<!-- ACTIONS -->
+<div class="modal-actions">
+<button class="secondary-button" id="modalCloseButton">
+                    Close
+                </button>
+<button class="primary-button" id="addToLookBtn">
+<i class="fa-solid fa-plus"></i>
+                    Add to My Look
+                </button>
+</div>
+</div>
+</div>
+</div><section class="ai-stylist-dashboard hidden" id="aiStylistSection">
+<!-- HEADER -->
+<div class="ai-dashboard-header">
+<div>
+<span class="section-label">
+                AURAKIT AI ASSISTANT
+            </span>
+<h2>
+                Meet your AI Stylist 🤖
+            </h2>
+<p>
+                Ask for outfit ideas, styling tips,
+                colors and occasion recommendations.
+            </p>
+</div>
+<div class="ai-status">
+<span class="status-dot"></span>
+
+            Online
+
+        </div>
+</div>
+<!-- =================================================
+         CHAT CONTAINER
+         ================================================= -->
+<div class="chat-container">
+<!-- CHAT HEADER -->
+<div class="chat-header">
+<div class="ai-avatar">
+<i class="fa-solid fa-wand-magic-sparkles"></i>
+</div>
+<div>
+<strong>
+                    Aurakit Stylist
+                </strong>
+<small>
+                    Personal Style Assistant
+                </small>
+</div>
+</div>
+<!-- CHAT MESSAGES -->
+<div class="chat-messages" id="chatMessages">
+<!-- INITIAL MESSAGE -->
+<div class="message ai-message">
+<div class="message-avatar">
+                    ✨
+                </div>
+<div class="message-bubble">
+<p>
+                        Hi! I'm your Aurakit AI Stylist. 💕
+                    </p>
+<p>
+                        I can help you choose outfits,
+                        hairstyles, makeup and colors
+                        based on your personal style profile.
+                    </p>
+</div>
+</div>
+</div>
+<!-- =================================================
+             QUICK QUESTIONS
+             ================================================= -->
+<div class="quick-questions">
+<span>
+                Try asking
+            </span>
+<div class="quick-buttons">
+<button class="quick-question" data-question="What should I wear for a date?">
+                    💕 Date outfit
+                </button>
+<button class="quick-question" data-question="What colors suit me?">
+                    🎨 My colors
+                </button>
+<button class="quick-question" data-question="What hairstyle should I try?">
+                    💇 Hairstyle
+                </button>
+<button class="quick-question" data-question="Give me a complete look.">
+                    ✨ Complete look
+                </button>
+</div>
+</div>
+<!-- =================================================
+             INPUT
+             ================================================= -->
+<div class="chat-input-area">
+<input autocomplete="off" id="chatInput" placeholder="Ask your stylist anything..." type="text"/>
+<button class="chat-send-button" id="sendChatBtn">
+<i class="fa-solid fa-paper-plane"></i>
+</button>
+</div>
+</div>
+<!-- =================================================
+         PROFILE SNAPSHOT
+         ================================================= -->
+<div class="ai-profile-snapshot">
+<div>
+<span class="mini-label">
+                CURRENT STYLE PROFILE
+            </span>
+<h3>
+                What your AI Stylist knows
+            </h3>
+</div>
+<div class="snapshot-tags" id="aiProfileTags">
+<span>Face: Oval</span>
+<span>Skin: Medium</span>
+<span>Body: Curvy</span>
+<span>Occasion: Date</span>
+</div>
+</div>
+</section><section class="look-builder-dashboard hidden" id="lookBuilderSection">
+<!-- HEADER -->
+<div class="look-builder-header">
+<div>
+<span class="section-label">
+                STYLE CREATOR
+            </span>
+<h2>
+                Build Your Look 👗
+            </h2>
+<p>
+                Mix and match your favorite styles
+                to create your own complete look.
+            </p>
+</div>
+<div class="builder-status">
+<i class="fa-solid fa-sparkles"></i>
+
+            Personal Studio
+
+        </div>
+</div>
+<!-- ================================================
+         LOOK PREVIEW
+         ================================================ -->
+<div class="builder-layout">
+<!-- LEFT: PREVIEW -->
+<div class="look-canvas">
+<div class="canvas-header">
+<div>
+<span class="mini-label">
+                        LIVE PREVIEW
+                    </span>
+<h3>
+                        Your Custom Look
+                    </h3>
+</div>
+<span class="canvas-score" id="builderScore">
+                    0%
+                </span>
+</div>
+<div class="preview-person">
+<!-- Main Outfit -->
+<img alt="Outfit Preview" class="builder-main-image" id="builderOutfitImage" src="Y2k2.jpg">
+<!-- Optional Overlay -->
+<div class="preview-label" id="builderLookName">
+                    Choose your pieces
+                </div>
+</img></div>
+<!-- CURRENT ITEMS -->
+<div class="current-items" id="currentItems">
+<div class="current-item">
+<span>
+                        👓 Glasses
+                    </span>
+<strong>
+                        Not selected
+                    </strong>
+</div>
+<div class="current-item">
+<span>
+                        💇 Hair
+                    </span>
+<strong>
+                        Not selected
+                    </strong>
+</div>
+<div class="current-item">
+<span>
+                        💄 Makeup
+                    </span>
+<strong>
+                        Not selected
+                    </strong>
+</div>
+<div class="current-item">
+<span>
+                        👗 Outfit
+                    </span>
+<strong>
+                        Not selected
+                    </strong>
+</div>
+</div>
+<!-- ACTIONS -->
+<div class="builder-actions">
+<button class="secondary-button" id="clearBuilderBtn">
+<i class="fa-solid fa-rotate-left"></i>
+                    Clear
+                </button>
+<button class="primary-button" id="saveBuilderLookBtn">
+<i class="fa-regular fa-heart"></i>
+                    Save This Look
+                </button>
+</div>
+</div>
+<!-- ============================================
+             RIGHT: ITEM SELECTION
+             ============================================ -->
+<div class="builder-options">
+<!-- TABS -->
+<div class="builder-tabs">
+<button class="builder-tab active" data-builder-category="glasses">
+                    👓 Glasses
+                </button>
+<button class="builder-tab" data-builder-category="hair">
+                    💇 Hair
+                </button>
+<button class="builder-tab" data-builder-category="makeup">
+                    💄 Makeup
+                </button>
+<button class="builder-tab" data-builder-category="outfit">
+                    👗 Outfit
+                </button>
+</div>
+<!-- OPTIONS -->
+<div class="builder-option-grid" id="builderOptionGrid">
+</div>
+</div>
+</div>
+</section>
+<!-- =====================================================
+     STYLE PROFILE DASHBOARD
+     ===================================================== -->
+<section class="dashboard-section hidden" id="favoritesSection">
+<div class="dashboard-heading">
+<div>
+<span class="section-label">
+       YOUR COLLECTION
+      </span>
+<h2>
+       My Favorites ❤️
+      </h2>
+<p>
+       Your saved looks and favorite styling ideas.
+      </p>
+</div>
+<span class="item-count" id="favoriteCount">
+      0 Looks
+     </span>
+</div>
+<div class="saved-grid" id="favoritesGrid">
+</div>
+</section>
+<section class="dashboard-section hidden" id="looksSection">
+<div class="dashboard-heading">
+<div>
+<span class="section-label">
+       STYLE COLLECTION
+      </span>
+<h2>
+       My Looks 👗
+      </h2>
+<p>
+       Every look you've created with Aurakit.
+      </p>
+</div>
+<button class="primary-button" id="createLookFromDashboard">
+      Create New Look
+      <i class="fa-solid fa-plus">
+</i>
+</button>
+</div>
+<div class="saved-grid" id="looksGrid">
+</div>
+</section>
+<section class="dashboard-section hidden" id="historySection">
+<div class="dashboard-heading">
+<div>
+<span class="section-label">
+       RECENT ACTIVITY
+      </span>
+<h2>
+       Style History 🕘
+      </h2>
+<p>
+       Your recently generated recommendations.
+      </p>
+</div>
+<button class="clear-history" id="clearHistoryBtn">
+      Clear History
+     </button>
+</div>
+<div class="history-list" id="historyList">
+</div>
+</section>
+<section class="profile-dashboard hidden" id="profileSection">
+<!-- HEADER -->
+<div class="profile-dashboard-header">
+<div>
+<span class="section-label">
+       PERSONAL STYLE IDENTITY
+      </span>
+<h2>
+       My Style Profile ✨
+      </h2>
+<p>
+       A snapshot of your features,
+                preferences and signature style.
+      </p>
+</div>
+<button class="secondary-button" id="editProfileDashboard">
+<i class="fa-solid fa-pen">
+</i>
+      Edit Profile
+     </button>
+</div>
+<!-- =====================================================
+     COLOR PALETTE DASHBOARD
+     ===================================================== -->
+<!-- =====================================
+         PROFILE HERO
+         ===================================== -->
+<div class="profile-hero">
+<div class="profile-hero-left">
+<div class="big-profile-avatar">
+       K
+      </div>
+<div>
+<span class="mini-label">
+        YOUR STYLE PERSONALITY
+       </span>
+<h2 id="profilePersonality">
+        Soft Elegant
+       </h2>
+<p id="profileTagline">
+        Effortless, feminine and refined.
+       </p>
+</div>
+</div>
+<div class="profile-hero-right">
+<div class="profile-score">
+<strong id="profileOverallScore">
+        94%
+       </strong>
+<span>
+        Style Match
+       </span>
+</div>
+</div>
+</div>
+<!-- =====================================
+         PROFILE ATTRIBUTES
+         ===================================== -->
+<div class="profile-grid">
+<!-- FACE -->
+<div class="profile-info-card">
+<div class="profile-info-icon">
+<i class="fa-regular fa-face-smile">
+</i>
+</div>
+<div>
+<span>
+        Face Shape
+       </span>
+<strong id="profileFaceShape">
+        Oval
+       </strong>
+</div>
+</div>
+<!-- SKIN -->
+<div class="profile-info-card">
+<div class="profile-info-icon">
+<i class="fa-solid fa-droplet">
+</i>
+</div>
+<div>
+<span>
+        Skin Tone
+       </span>
+<strong id="profileSkinTone">
+        Medium
+       </strong>
+</div>
+</div>
+<!-- BODY -->
+<div class="profile-info-card">
+<div class="profile-info-icon">
+<i class="fa-solid fa-person">
+</i>
+</div>
+<div>
+<span>
+        Body Shape
+       </span>
+<strong id="profileBodyShape">
+        Curvy
+       </strong>
+</div>
+</div>
+<!-- HEIGHT -->
+<div class="profile-info-card">
+<div class="profile-info-icon">
+<i class="fa-solid fa-ruler-vertical">
+</i>
+</div>
+<div>
+<span>
+        Height
+       </span>
+<strong id="profileHeight">
+        160–168 cm
+       </strong>
+</div>
+</div>
+<!-- OCCASION -->
+<div class="profile-info-card profile-wide">
+<div class="profile-info-icon">
+<i class="fa-regular fa-calendar">
+</i>
+</div>
+<div>
+<span>
+        Favorite Occasion
+       </span>
+<strong id="profileOccasion">
+        Date
+       </strong>
+</div>
+</div>
+</div>
+<!-- =====================================
+         STYLE TAGS
+         ===================================== -->
+<div class="profile-style-section">
+<div class="subsection-header">
+<div>
+<span class="section-label">
+        YOUR STYLE VIBE
+       </span>
+<h3>
+        Signature Style
+       </h3>
+</div>
+</div>
+<div class="style-tags" id="styleTags">
+<span class="style-tag">
+       ✨ Elegant
+      </span>
+<span class="style-tag">
+       💕 Feminine
+      </span>
+<span class="style-tag">
+       🌸 Soft
+      </span>
+<span class="style-tag">
+       👗 Romantic
+      </span>
+</div>
+</div>
+<!-- =====================================
+         BEST FOR
+         ===================================== -->
+<div class="best-for-section">
+<div class="subsection-header">
+<div>
+<span class="section-label">
+        RECOMMENDED OCCASIONS
+       </span>
+<h3>
+        You're likely to shine here
+       </h3>
+</div>
+</div>
+<div class="occasion-grid">
+<div class="occasion-card">
+<span class="occasion-emoji">
+        💕
+       </span>
+<strong>
+        Date
+       </strong>
+<small>
+        Romantic looks
+       </small>
+</div>
+<div class="occasion-card">
+<span class="occasion-emoji">
+        ☕
+       </span>
+<strong>
+        Cafe
+       </strong>
+<small>
+        Effortless style
+       </small>
+</div>
+<div class="occasion-card">
+<span class="occasion-emoji">
+        📸
+       </span>
+<strong>
+        Photoshoot
+       </strong>
+<small>
+        Statement looks
+       </small>
+</div>
+<div class="occasion-card">
+<span class="occasion-emoji">
+        💍
+       </span>
+<strong>
+        Wedding
+       </strong>
+<small>
+        Elegant looks
+       </small>
+</div>
+</div>
+</div>
+<!-- =====================================
+         STYLE SUMMARY
+         ===================================== -->
+<div class="profile-summary">
+<div class="why-icon">
+      ✨
+     </div>
+<div>
+<span class="mini-label">
+       STYLE SUMMARY
+      </span>
+<h3>
+       Your Signature Look
+      </h3>
+<p id="profileSummaryText">
+       Your profile combines your
+                natural features with a refined
+                feminine style. Aurakit focuses
+                on balanced silhouettes, flattering
+                colors and occasion-appropriate
+                outfits for you.
+      </p>
+</div>
+</div>
+</section>
+<section class="palette-dashboard hidden" id="paletteSection">
+<!-- HEADER -->
+<div class="palette-dashboard-header">
+<div>
+<span class="section-label">
+       PERSONAL COLOR GUIDE
+      </span>
+<h2>
+       Your Color Palette 🎨
+      </h2>
+<p>
+       Discover the colors that complement
+                your skin tone and personal style.
+      </p>
+</div>
+<div class="palette-badge">
+<i class="fa-solid fa-palette">
+</i>
+      Personalized
+     </div>
+</div>
+<!-- =====================================
+         MAIN PALETTE HERO
+         ===================================== -->
+<div class="palette-hero">
+<div class="palette-hero-info">
+<span class="mini-label">
+       YOUR CURRENT SKIN TONE
+      </span>
+<h2 id="paletteSkinTone">
+       Medium
+      </h2>
+<p id="paletteDescription">
+       Warm and versatile shades
+                create a harmonious look.
+      </p>
+</div>
+<div class="palette-mini-preview">
+<span>
+       Best colors
+      </span>
+<div class="mini-color-row" id="miniColorRow">
+</div>
+</div>
+</div>
+<!-- =====================================
+         BEST COLORS
+         ===================================== -->
+<div class="palette-group">
+<div class="palette-group-header">
+<div>
+<span class="section-label">
+        MOST FLATTERING
+       </span>
+<h3>
+        Your Best Colors ✨
+       </h3>
+</div>
+</div>
+<div class="large-color-grid" id="bestColorsGrid">
+</div>
+</div>
+<!-- =====================================
+         NEUTRAL COLORS
+         ===================================== -->
+<div class="palette-group">
+<div class="palette-group-header">
+<div>
+<span class="section-label">
+        EVERYDAY ESSENTIALS
+       </span>
+<h3>
+        Best Neutrals 🤍
+       </h3>
+</div>
+</div>
+<div class="neutral-grid" id="neutralColorsGrid">
+</div>
+</div>
+<!-- =====================================
+         MAKEUP COLORS
+         ===================================== -->
+<div class="palette-group">
+<div class="palette-group-header">
+<div>
+<span class="section-label">
+        BEAUTY COLORS
+       </span>
+<h3>
+        Makeup Shades 💄
+       </h3>
+</div>
+</div>
+<div class="makeup-color-grid" id="makeupColorsGrid">
+</div>
+</div>
+<!-- =====================================
+         STYLE TIP
+         ===================================== -->
+<div class="palette-tip">
+<div class="palette-tip-icon">
+      💡
+     </div>
+<div>
+<span class="mini-label">
+       STYLING TIP
+      </span>
+<h3>
+       How to use your palette
+      </h3>
+<p id="paletteTipText">
+       Use your best colors for tops,
+                accessories and makeup accents.
+                Combine them with your neutral
+                shades for an effortless look.
+      </p>
+</div>
+</div>
+<!-- =====================================
+         COPY PALETTE
+         ===================================== -->
+<div class="palette-actions">
+<button class="secondary-button" id="copyPaletteBtn">
+<i class="fa-regular fa-copy">
+</i>
+      Copy Color Codes
+     </button>
+</div>
+</section>
+
+<!-- SETTINGS DASHBOARD -->
+<section class="settings-dashboard hidden" id="settingsSection">
+  <div class="settings-header">
+    <div>
+      <span class="section-label">PREFERENCES</span>
+      <h2>Settings ⚙️</h2>
+      <p>Customize Aurakit and manage your saved data.</p>
+    </div>
+  </div>
+  <div class="settings-card">
+    <div class="setting-row">
+      <div><strong>Dark Mode</strong><small>Use a darker interface for comfortable viewing.</small></div>
+      <label class="switch"><input type="checkbox" id="darkModeToggle"><span></span></label>
+    </div>
+    <div class="setting-row">
+      <div><strong>Animations</strong><small>Enable smooth hover and page transitions.</small></div>
+      <label class="switch"><input type="checkbox" id="animationsToggle" checked><span></span></label>
+    </div>
+    <div class="setting-row danger-row">
+      <div><strong>Reset Saved Data</strong><small>Remove saved looks, favorites and history from this browser.</small></div>
+      <button class="secondary-button danger-button" id="resetDataBtn">Reset Data</button>
+    </div>
+  </div>
+</section>
+</main>
+<script src="script(6).js">
+</script>
+</body>
+</html>
